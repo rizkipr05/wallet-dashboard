@@ -6,7 +6,7 @@
 
 ## ✨ Fitur Utama  
 
-- 🔐 **Clerk Authentication** – login via Email, Google, atau GitHub  
+- 🔐 **Clerk Authentication** – login via Email, Google, atau Metamask
 - 👛 **MetaMask Integration** – connect wallet langsung dari browser  
 - 💰 **Balance Tracker** – lihat saldo ETH & token ERC-20 secara realtime  
 - 🗂️ **Simpan Wallet** ke metadata user Clerk  
